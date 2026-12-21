@@ -48,7 +48,7 @@ Input limits: 30 V DC and 12 V AC. There is no galvanic isolation and no mains o
 - Fabricated by hand: iron-on toner transfer and chemical etching (hydrochloric acid and hydrogen peroxide, done outdoors with gloves and a mask)
 - Lessons learned: some power tracks needed marker touch-ups after a weak toner transfer, and the holes were drilled by hand
 
-[Schematic.pdf](https://github.com/user-attachments/files/36679744/Schematic.pdf)
+<img width="1024" height="791" alt="1797891384209-c751f7a8-6834-48b0-a60c-620cbad35c01_1" src="https://github.com/user-attachments/assets/eea7cb19-a0ac-4c51-ae7f-fe4ce2cc1b77" />
 
 <img width="1024" height="791" alt="1797890848593-053df886-bcad-4318-b9e7-6e4f4fcf861a_1" src="https://github.com/user-attachments/assets/5239029a-3010-4cb5-82b8-cc01ebbe798d" />
 
@@ -66,7 +66,7 @@ C/C++ with the Arduino IDE and the Espressif ESP32 core (libraries: Adafruit_GFX
 - After building the board, continuity was checked before and after soldering, and the +5 V, +3.3 V and Vref (1.65 V) rails were measured.
 - Functional tests used sine, square and triangle signals from a function generator between **100 Hz and 10 kHz**. The upper limit of the instrument could not be verified with the equipment available.
 
-<!-- triangle 1 kHz, square/step 1 kHz -->
+<img width="1712" height="914" alt="1" src="https://github.com/user-attachments/assets/2ee0fea2-1835-42ce-a407-60ead4d2652f" />
 
 ## Known limitations
 
