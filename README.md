@@ -4,7 +4,7 @@ A low-cost, two-channel digital oscilloscope built around an **ESP32** and a **3
 
 University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), December 2026.
 
-<!-- Add a photo of the finished prototype: ![Scope4All prototype](images/prototype.jpg) -->
+<img width="1600" height="1204" alt="1" src="https://github.com/user-attachments/assets/be774318-f48e-4bb4-a614-0911509fb429" />
 
 ## My contribution
 
@@ -19,7 +19,7 @@ Team of four. I planned the initial concept of the circuits and the analog input
 - Edge trigger with 10 mV hysteresis and sub-sample interpolation, with averaging over several sweeps
 - Flicker-free display: the trace is drawn on an off-screen canvas and pushed to the TFT over SPI at 40 MHz
 - Rotary encoder (KY-040) read through interrupts; settings are saved to non-volatile memory after 2 s of inactivity
-- Status LEDs (run, stop, trigger, overload, gain) driven by a 74HC595 shift register
+- Status LEDs (run, stop, trigger, overload, gain) by the ESP32
 - Powered from a 9–12 V supply through an LM2596 buck regulator
 
 ## System overview
@@ -27,10 +27,8 @@ Team of four. I planned the initial concept of the circuits and the analog input
 ```
 BNC/SMA input -> AC/GND/DC coupling -> 11:1 attenuator + Vref (1.65 V) -> LM224N gain stage
               -> RC anti-aliasing filter + clamp diodes -> ESP32 ADC -> ILI9341 TFT
-                                                         ESP32 -> 74HC595 -> status LEDs
+                                                           ESP32 -> status LEDs
 ```
-
-<!-- Add the block diagram image: ![Block diagram](docs/block-diagram.png) -->
 
 ## Hardware
 
