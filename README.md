@@ -11,7 +11,7 @@ University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), Dec
 ## Features
 
 - Two analog channels shown in real time (ESP32 ADC, GPIO34 and GPIO35)
-- Input coupling selector AC / DC / GND, 11:1 resistive attenuator and DC level shift (Vref 1.65 V) so the ESP32 can display AC signals within 0–3.3 V
+- Input coupling selector AC / DC, 11:1 resistive attenuator and DC level shift (Vref 1.65 V) so the ESP32 can display AC signals within 0–3.3 V
 - Selectable gain (×1, ×2, ×5, ×10) with an LM224N op-amp stage
 - Anti-aliasing RC low-pass filter and Schottky clamp diodes to protect the ADC
 - Edge trigger with 10 mV hysteresis and sub-sample interpolation, with averaging over several sweeps
