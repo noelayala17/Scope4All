@@ -25,7 +25,7 @@ University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), Dec
 ```
 BNC/SMA input -> AC/GND/DC coupling -> 11:1 attenuator + Vref (1.65 V) -> LM224N gain stage
               -> RC anti-aliasing filter + clamp diodes -> ESP32 ADC -> ILI9341 TFT
-                                                           ESP32 -> status LEDs
+                                                           ESP32 GPIO -> status LEDs
 ```
 
 ## Hardware
@@ -35,7 +35,8 @@ BNC/SMA input -> AC/GND/DC coupling -> 11:1 attenuator + Vref (1.65 V) -> LM224N
 | ESP32 DevKit V1 | Acquisition, processing, display and control |
 | TFT 320×240, SPI (ILI9341) | Waveform display |
 | LM224N quad op-amp | Reference buffer and gain stage |
-| GPIO | Status LED outputs |
+| DPDT ON-OFF-ON switch | 	AC / DC input coupling |
+| ON-OFF switches | Manual gain selection |
 | LM2596 module | 9–12 V to 5 V / 3.3 V supply |
 | KY-040 rotary encoder | Menu and scale control |
 
@@ -70,12 +71,13 @@ C/C++ with the Arduino IDE and the Espressif ESP32 core (libraries: Adafruit_GFX
 
 ## Known limitations
 
+- The coupling switch has no ground position: in its center (OFF) position the input floats and acts as an antenna, picking up electromagnetic noise that shows on the display
 - The ESP32 ADC is multiplexed, so the two channels are sampled one after the other (the firmware compensates the delay mathematically) and it is non-linear close to 0 V and 3.3 V.
 - Bandwidth is limited to low and medium frequencies (about 30–50 kHz) by the anti-aliasing filter and the op-amp slew rate (0.5 V/µs).
 - Parts were limited to local stock (LM224N, LM2596, 1N60P), which ruled out external ADCs and fast rail-to-rail op-amps.
-
 ## Future improvements
 
+- A true GND position for the input (for example, a 3-position selector that connects the input to ground) to remove the floating-input noise
 - Simultaneous sampling of both channels
 - 4-layer SMD PCB with a continuous ground plane, industrially fabricated
 - Faster rail-to-rail op-amp, and coupling and gain selected from the encoder instead of mechanical switches
