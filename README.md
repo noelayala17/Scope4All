@@ -62,7 +62,7 @@ C/C++ with the Arduino IDE and the Espressif ESP32 core (libraries: Adafruit_GFX
 - After building the board, continuity was checked before and after soldering, and the +5 V, +3.3 V and Vref (1.65 V) rails were measured.
 - Functional tests used sine, square and triangle signals from a function generator between **100 Hz and 10 kHz**. The upper limit of the instrument could not be verified with the equipment available.
 
-<!-- Add test screenshots: triangle 1 kHz, square/step 1 kHz -->
+<!-- triangle 1 kHz, square/step 1 kHz -->
 
 ## Known limitations
 
