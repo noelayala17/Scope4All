@@ -84,7 +84,7 @@ C/C++ with the Arduino IDE and the Espressif ESP32 core (libraries: Adafruit_GFX
 
 ## Cost
 
-About L 2,201 in total (L 1,271 purchased, the rest from parts already in stock).
+About $81.90 in total ($47.31 purchased, the rest from parts already in stock).
 
 ## Tools
 
@@ -92,5 +92,4 @@ Altium Designer · Multisim · Falstad · Arduino IDE (ESP32 core)
 
 ## Team
 
-<!-- Add teammates' names (with their permission) -->
 Andrés Emilio Raudales Mejía · Noel David Ayala García · Maicon Samuel Padilla Cáceres · Lester Jhossel Escobar Romero
