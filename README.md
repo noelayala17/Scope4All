@@ -6,10 +6,6 @@ University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), Dec
 
 <img width="1600" height="1204" alt="1" src="https://github.com/user-attachments/assets/be774318-f48e-4bb4-a614-0911509fb429" />
 
-## My contribution
-
-Team of four. I planned the initial concept of the circuits and the analog input stage, and I designed the **schematic and routed the PCB in Altium Designer**. The team simulated, programmed and tested the instrument together.
-
 ## Features
 
 - Two analog channels shown in real time (ESP32 ADC, GPIO34 and GPIO35)
@@ -37,7 +33,7 @@ BNC/SMA input -> AC/GND/DC coupling -> 11:1 attenuator + Vref (1.65 V) -> LM224N
 | ESP32 DevKit V1 | Acquisition, processing, display and control |
 | TFT 320×240, SPI (ILI9341) | Waveform display |
 | LM224N quad op-amp | Reference buffer and gain stage |
-| 74HC595 | Status LED outputs |
+| GPIO | Status LED outputs |
 | LM2596 module | 9–12 V to 5 V / 3.3 V supply |
 | KY-040 rotary encoder | Menu and scale control |
 
