@@ -46,8 +46,6 @@ Input limits: 30 V DC and 12 V AC. There is no galvanic isolation and no mains o
 - Fabricated by hand: iron-on toner transfer and chemical etching (hydrochloric acid and hydrogen peroxide, done outdoors with gloves and a mask)
 - Lessons learned: some power tracks needed marker touch-ups after a weak toner transfer, and the holes were drilled by hand
 
-<img width="1024" height="791" alt="1797890885385-63bf2b56-92af-4efe-b201-72366fb5c966_1" src="https://github.com/user-attachments/assets/e407b882-355b-4e86-b79d-2869bd130797" />
-
 <img width="1024" height="791" alt="1797890848593-053df886-bcad-4318-b9e7-6e4f4fcf861a_1" src="https://github.com/user-attachments/assets/5239029a-3010-4cb5-82b8-cc01ebbe798d" />
 
 ## Firmware
