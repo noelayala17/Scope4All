@@ -8,6 +8,10 @@ University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), Dec
 
 <img width="1600" height="1204" alt="1" src="https://github.com/user-attachments/assets/be774318-f48e-4bb4-a614-0911509fb429" />
 
+## Demo
+
+[▶ Ver demostración en YouTube]((https://youtu.be/ZeJwXytYK2w))
+
 ## Features
 
 - Two analog channels shown in real time (ESP32 ADC, GPIO34 and GPIO35)
