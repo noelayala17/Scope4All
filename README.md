@@ -10,7 +10,11 @@ University project for *Microprocessors II*, CEUTEC (Tegucigalpa, Honduras), Dec
 
 ## Demo
 
-[▶ Ver demostración en YouTube]((https://youtu.be/ZeJwXytYK2w))
+
+
+https://github.com/user-attachments/assets/d55e04aa-06b7-40c5-afd7-e15ee770db5a
+
+
 
 ## Features
 
